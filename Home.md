@@ -1,4 +1,6 @@
 Welcome to the SQLITE wiki!
+SQLite Credits to previous developers:sitonmoon url: https://github.com/sitonmoon/UE4SimpleSQLite/releases
+
 
 This release zip include a test DB file and a test map for UE 4.27.
 You should move the DB file to 'Content' of your project !
